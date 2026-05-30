@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .input-field {
+    @apply w-full rounded-lg border border-gray-300 px-4 py-3 text-sm
+           focus:border-purple-500 focus:outline-none focus:ring-2
+           focus:ring-purple-200 transition-colors;
+  }
+
+  .btn-primary {
+    @apply w-full rounded-lg bg-purple-600 px-6 py-3 text-sm font-semibold
+           text-white hover:bg-purple-700 focus:outline-none focus:ring-2
+           focus:ring-purple-500 focus:ring-offset-2 transition-colors
+           disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .error-text {
+    @apply mt-1 text-xs text-red-500;
+  }
+}
